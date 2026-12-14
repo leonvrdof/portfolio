@@ -2,7 +2,7 @@
 LIA = [
  # MVP 1.1 (10/11/2026): nova funcionalidade Dicas do destino, depois do teste do primeiro participante
  ("Testar o MVP da Lia</a></p>",
-  "Testar o MVP da Lia</a></p>\n<p>Depois do lançamento, o MVP ganhou duas versões a partir do teste de usabilidade: a 1.1, com dicas de passeios do destino, como a Dona Lígia tinha pedido na validação, e a 1.2, que segue a conversa mesmo sem as datas da viagem. Os detalhes estão em “O que mudei, e por quê”.</p>"),
+  "Testar o MVP da Lia</a></p>\n<p>Depois do lançamento, o MVP ganhou duas versões a partir do teste de usabilidade: a 1.1, com dicas de passeios do destino, como a Dona Lígia tinha pedido na validação, e a 1.2, que segue a conversa mesmo sem as datas da viagem. Os detalhes estão em “Da observação à decisão”, no teste de usabilidade.</p>"),
  ("Além disso, fatores externos, como a rotina de trabalho do esposo, acabam dificultando a tomada de decisão e fazendo com que ela adie viagens repetidamente, o que gera frustração e estresse, principalmente pela sensação de que o tempo está passando e ela não está aproveitando como gostaria.",
   "A rotina de trabalho do esposo também pesa: ela adia viagens repetidamente, e isso gera frustração e estresse, com a sensação de que o tempo está passando e ela não está aproveitando como gostaria."),
  ("Esse cenário mostra a necessidade de uma solução que ofereça mais clareza, segurança e apoio para pessoas que desejam viajar, mas se sentem perdidas diante de tantas escolhas e informações.",
