@@ -113,15 +113,15 @@ def _roadmap(linhas, rotulo):
 LIA = (
     '<h2 class="ch">Teste de usabilidade</h2>\n'
     + _resumo('11 pessoas tentaram escolher o destino de uma viagem conversando com a Lia. 7 conseguiram. '
-              'As 4 falhas tiveram 3 causas, e a primeira já virou a versão 1.2.')
+              'As 4 falhas tiveram 3 causas, e a das datas já virou a versão 1.2.')
     + '<h3>Resultados</h3>\n'
     + _kpis([
         ('64%', '7 de 11 pessoas escolheram o destino que queriam', 'Meta não batida: 80% ou mais', 'nao'),
-        ('4 falhas', '3 causas: leitura errada do pedido (1), datas fora do formato (1) e desistência nas perguntas de preferência (2)', '1 causa já corrigida', 'cor'),
+        ('4 falhas', '3 causas: leitura errada do pedido (1), datas fora do formato (1) e desistência nas perguntas de preferência (2)', '1 causa em validação', 'emv'),
         ('5 min 25 s', 'até confirmar a viagem, na mediana', 'O convite do teste falava em cerca de 5 minutos', None),
     ], 'Principais números do teste da Lia')
     + _notas([
-        ('Facilidade:', 'média 5,0, de 1 a 5, entre as 7 pessoas que chegaram ao fim. Quem desistiu não chegou à pergunta, por isso esse número não entra como resultado principal.'),
+        ('Facilidade:', 'média 5,0, de 1 a 5, entre as 7 pessoas que deram nota. Quem desistiu não chegou à pergunta, por isso esse número não entra como resultado principal.'),
         ('Recorte 50+:', '3 de 3 concluíram, todas com nota 5. É um bom sinal, mas a amostra é pequena.'),
     ])
     + '<h3>Da observação à decisão</h3>\n'
