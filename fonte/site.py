@@ -10,7 +10,7 @@ src = open(AQUI / 'saida' / 'portfolio-leonardo.html', encoding='utf-8').read()
 src = src.replace('<title>Leonardo Fernandes — Designer Conversacional</title>\n', '').replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 i = src.find('<style>'); j = src.find('</style>') + len('</style>')
 head_extra, corpo = src[:j], src[j:]
-desc = 'Portfólio de Leonardo Fernandes, designer conversacional e UX Writer em São Paulo. Cases de chatbots no WhatsApp e de product design.'
+desc = 'Portfólio de Leonardo Fernandes, designer conversacional e UX Writer. Cases de chatbots no WhatsApp e de product design.'
 html = f'''<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -91,7 +91,7 @@ _ficha = {"@context": "https://schema.org", "@graph": [
    "description": "Designer conversacional e UX Writer. Desenha conversas de chatbots e assistentes no WhatsApp.",
    "url": "https://leonvrdof.vercel.app/", **({"image": "https://leonvrdof.vercel.app" + _foto.group(1)} if _foto else {}),
    "sameAs": ["https://www.linkedin.com/in/leonvrdof", "https://github.com/leonvrdof"],
-   "address": {"@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR"},
+   "address": {"@type": "PostalAddress", "addressCountry": "BR"},
    "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universidade Anhembi Morumbi"}, {"@type": "CollegeOrUniversity", "name": "Universidade Cruzeiro do Sul"}],
    "knowsAbout": ["Design conversacional", "UX Writing", "Chatbots", "WhatsApp", "Content Design", "UX Design", "Acessibilidade"],
    "knowsLanguage": ["pt-BR", "es", "en"]},
