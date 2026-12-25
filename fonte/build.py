@@ -83,6 +83,8 @@ lia_b = lia_b + testes.LIA
 _m = re.search(r'<p>Quando o Tom estiver no ar, vou medir[\s\S]*?</p>\n', tom_b); assert _m, 'resultado tom'
 tom_b = tom_b.replace(_m.group(0), testes.TOM, 1)
 tom_b = troca(tom_b, *testes.TOM_APRENDIZADOS)
+for velho, novo in reescritas.TOM: tom_b = troca(tom_b, velho, novo)
+tom_b = troca(tom_b, '<h2 class="ch">Aprendizados</h2>', testes.TOM_AGENTE + '<h2 class="ch">Aprendizados</h2>')
 # Tom: resumo em caixa (mesmo conteúdo) e visuais com o que o case já diz
 _m = re.search(r'<h2 class="ch">Resumo</h2>[\s\S]*?Testar o MVP do Tom[\s\S]*?</p>\n', tom_b); assert _m, 'resumo tom'
 tom_b = tom_b.replace(_m.group(0), resumos.TOM, 1)
@@ -95,6 +97,7 @@ _m = re.search(r'<ul>\s*<li>Pedir o mínimo de dados\.[\s\S]*?</ul>\n', tom_b); 
 tom_b = tom_b.replace(_m.group(0), resumos.TOM_DECISOES, 1)
 _m = re.search(r'<p>V1: “Toque[\s\S]*?</p>\n<p>V2: “Como posso[\s\S]*?</p>\n', tom_b); assert _m, 'v1v2 tom'
 tom_b = tom_b.replace(_m.group(0), '<p>A mesma mensagem de boas-vindas, antes e depois das regras:</p>\n' + resumos.TOM_V1V2, 1)
+for velho, novo in reescritas.DRO: dro_b = troca(dro_b, velho, novo)
 dro_b = resumos.DRO + troca(dro_b, *resumos.DRO_DESAFIO)
 _m = re.search(r'<section class="pg-abre largo">\s*<dl class="pg-ficha">[\s\S]*?</dl>\s*</section>\s*', pet_b); assert _m, 'ficha petgram'
 pet_b = pet_b.replace(_m.group(0), resumos.PET + '\n', 1)

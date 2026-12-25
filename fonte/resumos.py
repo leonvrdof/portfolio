@@ -20,7 +20,9 @@ LIA = _resumo('resumo-lia',
     [('Contexto', 'Bootcamp DCIA da Blip, 2025, com mentoria individual'),
      ('Meu papel', 'Conversation designer, da entrevista ao protótipo'),
      ('Canais', 'WhatsApp e BlipChat'),
-     ('Modelo', 'Híbrido: menu guiado e IA em momentos específicos')],
+     ('Modelo', 'Híbrido: menu guiado e IA em momentos específicos'),
+     ('Funciona no protótipo', 'Escolha do destino, datas e dicas de passeios, com regras e botões'),
+     ('Só na versão completa', 'IA, passagens, hospedagem e checklist final')],
     '1 entrevista guiada, fluxo feliz em 4 etapas principais, jornada detalhada em 10 etapas, fluxo revisado depois da validação com a entrevistada e MVP 1.2 com dicas de passeios e datas em aberto. No teste de usabilidade, 7 de 11 pessoas escolheram o destino que queriam, com facilidade média de 5,0.',
     f'<a href="#lia-prototipo" data-scroll="1">Conversar com a Lia</a><a target="_blank" rel="noopener" href="{FIG_LIA}">Acessar os fluxos no Figma</a>')
 
@@ -29,7 +31,7 @@ DRO = _resumo('resumo-drogaria',
     [('Formato', 'Desafio de design'),
      ('Meu papel', 'Conversation designer e UX Writer'),
      ('Método', 'Double Diamond'),
-     ('Ferramentas', 'Figma e Hemingway App')],
+     ('Ferramentas', 'Figma e índice Flesch em português')],
     'fluxo em 4 etapas (boas-vindas, validação do cadastro, dúvidas frequentes e finalização) e nenhuma resposta gerada por IA.',
     f'<a target="_blank" rel="noopener" href="{FIG_DRO}">Acessar o fluxo no Figma</a>')
 
@@ -82,10 +84,12 @@ FIG_TOM = 'https://www.figma.com/design/CJn2oRnApcGtfmjt3jlMvd/Chatbot---Cl%C3%A
 
 TOM = _resumo('resumo-tom',
     'Projetei o Tom, assistente virtual da Clínica Veterinária Vila Matilde no WhatsApp, para tirar do telefone as dúvidas simples e os agendamentos que hoje interrompem a equipe durante os atendimentos.',
-    [('Formato', 'Projeto individual'),
+    [('Formato', 'Projeto individual de estudo'),
      ('Meu papel', 'Conversation designer, do começo ao fim: pesquisa, persona, fluxos, conteúdo e documentação'),
      ('Canal', 'WhatsApp'),
-     ('Ferramentas', 'Figma e Claude')],
+     ('Ferramentas', 'Figma, Claude e Gemini'),
+     ('Funciona no protótipo', 'Agendar, reagendar e cancelar consultas, cadastro de pets, endereço e agente de valores com IA'),
+     ('Só na versão completa', 'Receita digital e tirar dúvidas')],
     '12 skills no fluxo micro, 47 termos travados no Glossário, 50 regras de conteúdo numeradas e 88 decisões registradas com o motivo de cada uma. No teste de usabilidade, 8 de 8 pessoas agendaram a consulta sozinhas.',
     f'<a href="#tom-prototipo" data-scroll="1">Conversar com o Tom</a><a target="_blank" rel="noopener" href="{FIG_TOM}">Acessar o fluxo completo no Figma</a>')
 
@@ -111,7 +115,7 @@ TOM_DECISOES = '''<ul class="principios decisoes largo">
   <li><strong>Pedir o mínimo de dados</strong><span>O tutor é identificado pelo BSUID, o novo ID do WhatsApp, e o CPF só é pedido se for preciso.</span></li>
   <li><strong>Cadastro dentro da conversa</strong><span>Quem ainda não é cliente se cadastra com o Tom, sem esperar a equipe.</span></li>
   <li><strong>Palavras acessíveis</strong><span>Uma ação, um nome: “agendar” em todo o fluxo e “Selecione” no lugar de “Toque”.</span></li>
-  <li><strong>Saúde com limite</strong><span>O Tom dá só orientação geral. Em emergência, passa o telefone da clínica e chama a equipe na hora.</span></li>
+  <li><strong>Saúde com limite</strong><span>O Tom dá só orientação geral. Em emergência, passa o telefone da clínica. Se ela estiver fechada, indica um hospital veterinário 24 horas.</span></li>
   <li><strong>Confirmar antes de agendar</strong><span>O tutor escolhe entre os horários livres e confere um resumo com o valor.</span></li>
 </ul>
 '''

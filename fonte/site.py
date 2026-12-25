@@ -109,7 +109,7 @@ PAG = {
  'index': ('Leonardo Fernandes — Designer Conversacional', desc, '/'),
  'sobre': ('Sobre mim — Leonardo Fernandes', 'Trajetória de Leonardo Fernandes: formação, experiência e o caminho até o design conversacional e o UX Writing.', '/sobre'),
  'lia': ('Lia, assistente de viagens — Leonardo Fernandes', 'Assistente no WhatsApp que ajuda pessoas com 50 anos ou mais a escolher o destino da viagem, uma pergunta de cada vez. Com protótipo para testar.', '/lia'),
- 'tom': ('Tom, da Clínica Veterinária Vila Matilde — Leonardo Fernandes', 'Assistente no WhatsApp da clínica: agenda consultas, envia a receita digital e tira dúvidas sobre o cuidado com o pet. Com protótipo para testar.', '/tom'),
+ 'tom': ('Tom, da Clínica Veterinária Vila Matilde — Leonardo Fernandes', 'Assistente no WhatsApp da clínica: agenda, reagenda e cancela consultas e informa os valores. Com protótipo para testar.', '/tom'),
  'drogaria': ('Drogaria Popular — Leonardo Fernandes', 'Fluxo sem IA para o WhatsApp da farmácia: confere o cadastro pelo CPF e responde às dúvidas frequentes.', '/drogaria'),
  'petgram': ('Petgram — Leonardo Fernandes', 'App para tutores trocarem histórias e dicas de cuidado com cães e gatos. Projeto em grupo, da pesquisa ao teste de usabilidade.', '/petgram'),
  'assai': ('Redesign Assaí Atacadista — Leonardo Fernandes', 'Redesign do app para a compra acontecer dentro dele, com retirada na loja, sem depender do iFood e do Rappi.', '/assai'),

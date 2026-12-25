@@ -101,9 +101,9 @@ LIA_CANAIS = '<ul class="pg-chips pg-chips-claros canais" aria-label="Canais"><l
 # ---------- DROGARIA ----------
 DRO_DIAMANTE = '''<ol class="pg-diamante dd largo" aria-label="As quatro fases do Double Diamond">
   <li><em>Diverge</em><strong>Descobrir</strong><span>Quais são e de onde vêm os problemas?</span></li>
-  <li><em>Converge</em><strong>Definir</strong><span>Qual o problema devemos focar em resolver?</span></li>
+  <li><em>Converge</em><strong>Definir</strong><span>Em qual problema vamos focar?</span></li>
   <li><em>Diverge</em><strong>Desenvolver</strong><span>Quais são as soluções possíveis para o problema?</span></li>
-  <li><em>Converge</em><strong>Entregar</strong><span>A nossa solução de fato resolve o problema?</span></li>
+  <li><em>Converge</em><strong>Entregar</strong><span>A solução resolve o problema?</span></li>
 </ol>'''
 
 DRO_FLUXO = '''<ol class="as-flow largo" aria-label="Definição do fluxo conversacional">
@@ -113,11 +113,11 @@ DRO_FLUXO = '''<ol class="as-flow largo" aria-label="Definição do fluxo conver
 def _ramo(cond, txt):
     return f'<li class="mm-ramo"><b>{cond}</b> {txt}</li>'
 
-DRO_MAPA = '''<div class="mm largo" role="group" aria-label="Mapa mental do fluxo, redesenhado a partir do esboço à mão">
+DRO_MAPA = '''<div class="mm largo" role="group" aria-label="Mapa mental do fluxo, redesenhado a partir do esboço à mão, com as mensagens revisadas">
   <section><h4><span class="rotulo">01</span>Onboarding</h4><ol>
     <li>Mensagem do usuário</li>
     <li>É o primeiro contato?</li>''' + _ramo('Sim:', 'boas-vindas (“Sou sua assistente virtual e vou te ajudar”), envio da política de privacidade em PDF e pedido de aceite') + _ramo('Não:', '“Olá, seja bem-vindo de volta” e política de privacidade') + '''
-    <li>Aceitou a política?</li>''' + _ramo('Sim:', 'validar cadastro') + _ramo('Não:', 'voltar para o fluxo') + '''
+    <li>Aceitou a política?</li>''' + _ramo('Sim:', 'validar cadastro') + _ramo('Não:', '“Tudo bem. Sem o aceite, não consulto seu cadastro, mas posso tirar suas dúvidas.” Segue para o FAQ') + '''
   </ol></section>
   <section><h4><span class="rotulo">02</span>Validar cadastro</h4><ol>
     <li>“Agora, preciso saber se você tem cadastro com a gente”</li>
@@ -132,10 +132,10 @@ DRO_MAPA = '''<div class="mm largo" role="group" aria-label="Mapa mental do flux
     <li>“Te ajudo com algo mais?”</li>''' + _ramo('Sim:', 'voltar para o fluxo') + _ramo('Não:', 'finalizar a conversa') + '''
   </ol></section>
   <section class="mm-exc"><h4>Exceções</h4><ul>
-    <li><b>Erro no CPF:</b> “CPF errado, digite novamente”</li>
-    <li><b>Erro no telefone:</b> “Telefone errado, digite novamente”</li>
-    <li><b>Erro no botão</b></li>
-    <li><b>Erro no sim/não</b></li>
+    <li><b>Erro no CPF:</b> “Não consegui validar esse CPF. Confira os 11 números e envie de novo.”</li>
+    <li><b>Erro no telefone:</b> “Não consegui ler esse telefone. Envie o DDD e o número, só com números.”</li>
+    <li><b>Erro no botão:</b> “Não entendi sua resposta. Selecione uma das opções.”</li>
+    <li><b>Erro no sim/não:</b> “Para continuar, selecione Sim ou Não.”</li>
   </ul></section>
 </div>'''
 

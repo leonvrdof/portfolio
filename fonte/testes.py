@@ -113,11 +113,11 @@ def _roadmap(linhas, rotulo):
 LIA = (
     '<h2 class="ch">Teste de usabilidade</h2>\n'
     + _resumo('11 pessoas tentaram escolher o destino de uma viagem conversando com a Lia. 7 conseguiram. '
-              'As 4 falhas tiveram 3 causas, e a das datas já virou a versão 1.2.')
+              'As 4 falhas tiveram 3 causas, e duas já foram corrigidas: a das datas e a do “Natal”.')
     + '<h3>Resultados</h3>\n'
     + _kpis([
-        ('64%', '7 de 11 pessoas escolheram o destino que queriam', 'Meta não batida: 80% ou mais', 'nao'),
-        ('4 falhas', '3 causas: leitura errada do pedido (1), datas fora do formato (1) e desistência nas perguntas de preferência (2)', '1 causa em validação', 'emv'),
+        ('7 de 11', 'pessoas escolheram o destino que queriam', 'Meta não batida: 80% ou mais', 'nao'),
+        ('4 falhas', '3 causas: leitura errada do pedido (1), datas fora do formato (1) e desistência nas perguntas de preferência (2)', '2 causas em validação', 'emv'),
         ('5 min 25 s', 'até confirmar a viagem, na mediana', 'O convite do teste falava em cerca de 5 minutos', None),
     ], 'Principais números do teste da Lia')
     + _notas([
@@ -133,9 +133,12 @@ LIA = (
         ('“Sim” em “Posso te ajudar com mais alguma coisa?” voltou para a escolha do destino.',
          'Botões com a ação escrita: “Dicas de passeios”, “Planejar nova viagem” e “Não, obrigado”. É o MVP 1.1.',
          'Corrigido', 'Quem quer dicas recebe passeios do destino escolhido.'),
+        ('“Para o Natal e Ano Novo” virou uma viagem para a cidade de Natal.',
+         'A Lia pergunta antes de supor: “Você quer viajar para a cidade de Natal ou na época do Natal?”',
+         'Corrigido', 'Falta testar de novo com pessoas.'),
         ('“Bolívia” não foi reconhecido como destino.',
          'Quem digita um país recebe as cidades daquele país para escolher.',
-         'Validado', 'Ninguém depois digitou só o país.'),
+         'Corrigido', 'Falta testar de novo: ninguém digitou só o país depois da correção.'),
         ('“4 adultos e 1 criança” virou 4 pessoas.',
          'A Lia soma os grupos e ignora idades, como em “filho de 8 anos”.',
          'Validado', '23 casos de teste e nenhuma correção depois.'),
@@ -144,7 +147,7 @@ LIA = (
     + _tradeoffs([
         ('Regras e botões no lugar de IA para entender o pedido',
          'no WhatsApp, botões são previsíveis para quem tem 50 anos ou mais, e cada erro fica rastreável no painel.',
-         'pedidos compostos, como “Natal e Ano Novo”, são lidos ao pé da letra.'),
+         'cada frase com duplo sentido, como “Natal”, precisa virar uma regra escrita à mão.'),
         ('Quatro perguntas de preferência antes de sugerir',
          'elas personalizam a sugestão de destino.',
          '2 pessoas desistiram antes de ver qualquer destino.'),
@@ -161,8 +164,6 @@ LIA = (
     ])
     + '<h3>Roadmap V2</h3>\n'
     + _roadmap([
-        ('Agora', 'Perguntar antes de supor: “Você quer dizer a cidade de Natal ou a época do Natal?”',
-         'Foi uma falha direta da tarefa, e a correção é pequena.', 'Nenhuma leitura errada na próxima rodada.'),
         ('Agora', 'Mostrar 2 destinos depois da 2ª pergunta de preferência, e não da 4ª.',
          'São 2 das 4 falhas.', 'Quantas pessoas chegam às sugestões.'),
         ('Próximo', 'Não encerrar a conversa por um “não” no meio de uma frase longa.',
@@ -180,12 +181,13 @@ TOM = (
               'Todas conseguiram sozinhas, e o teste mostrou dois atritos que viraram as prioridades da próxima versão.')
     + '<h3>Resultados</h3>\n'
     + _kpis([
-        ('100%', '8 de 8 pessoas agendaram a consulta sozinhas', 'Meta batida: 80% ou mais', 'ok'),
-        ('0 de 8', 'precisaram da equipe da clínica', 'Meta batida: 20% ou menos', 'ok'),
+        ('8 de 8', 'pessoas agendaram a consulta sozinhas', 'Meta batida: 80% ou mais', 'ok'),
+        ('0 de 8', 'pediram ajuda da equipe, que é simulada no protótipo', 'Meta batida: 20% ou menos', 'ok'),
         ('2 min 47 s', 'da primeira mensagem até a consulta confirmada, na mediana', 'Tempo do caminho principal', None),
     ], 'Principais números do teste do Tom')
     + _notas([
-        ('Satisfação:', '100% de notas 4 ou 5, em 6 respostas. Duas pessoas não deram nota.'),
+        ('Como ler estes números:', 'com 8 pessoas, o teste mostra onde a conversa trava. Ele não prova que todo tutor vai conseguir agendar.'),
+        ('Satisfação:', 'as 6 pessoas que responderam deram nota 4 ou 5. As outras 2 não deram nota.'),
         ('Onde houve atrito mesmo assim:', 'um pedido escrito por extenso no menu caiu no “não entendi”, e um pedido por horário à tarde não teve opção, porque a lista só tinha manhã.'),
     ])
     + '<h3>Da observação à decisão</h3>\n'
@@ -204,7 +206,7 @@ TOM = (
     + '<h3>Trade-offs do MVP</h3>\n'
     + _tradeoffs([
         ('Menu com opções no lugar de texto livre',
-         'é o caminho mais rápido e previsível, e explica os 2 min 47 s.',
+         'é um caminho previsível: o tutor vê na tela tudo o que o Tom faz.',
          'uma frase completa caiu no “não entendi”.'),
         ('Lembrete de consulta fora do MVP',
          'o foco foi provar o agendamento sem ajuda antes de cuidar do comparecimento.',
@@ -220,7 +222,7 @@ TOM = (
     + '<h3>Roadmap V2</h3>\n'
     + _roadmap([
         ('Agora', 'Reconhecer o pedido escrito, como agendar, consulta ou vacina, antes do “não entendi”.',
-         'É o único atrito do caminho principal.', 'Mensagens que caem no “não entendi”.'),
+         'É um dos dois atritos que apareceram no teste.', 'Mensagens que caem no “não entendi”.'),
         ('Agora', 'Perguntar o período, manhã ou tarde, antes de listar os horários.',
          'Evita mostrar uma lista que não serve.', 'Pedidos de outro horário.'),
         ('Próximo', 'Nova rodada com tarefas de quem volta: remarcar e trocar de pet.',
@@ -228,6 +230,40 @@ TOM = (
         ('Depois', 'Lembrete de consulta no dia anterior, com Confirmar e Remarcar.',
          'Ataca as faltas, o próximo problema da clínica.', 'Taxa de confirmação.'),
     ], 'Roadmap do Tom: o que fazer agora, depois e mais adiante')
+)
+
+# ---------- Tom: agente de valores com IA (testado em 24/12/2026 no protótipo publicado) ----------
+TOM_AGENTE = (
+    '<h2 class="ch">Agente de valores com IA</h2>\n'
+    '<p>Consulta e vacina têm preço fixo, e uma mensagem pronta resolve. A castração não: o valor muda com a espécie, o sexo e o porte. Por isso, só as dúvidas de valores são respondidas por um agente, ou seja, uma IA com uma função e limites definidos.</p>\n'
+    '<p>Antes de construir, escrevi uma especificação a partir de uma pergunta: o que o agente pode afirmar, o que ele pode estimar e o que ele nunca promete?</p>\n'
+    '<ul class="principios decisoes largo">'
+    '<li><strong>Pode afirmar</strong><span>Preços fixos, formas de pagamento e o que a clínica oferece ou não.</span></li>'
+    '<li><strong>Pode estimar</strong><span>A faixa de preço da castração, sempre dizendo que o valor final sai na consulta.</span></li>'
+    '<li><strong>Nunca promete</strong><span>Valor final da castração, data ainda não divulgada ou preço fora da tabela.</span></li>'
+    '</ul>\n'
+    '<p>Duas respostas reais do agente no teste:</p>\n'
+    '<div class="v1v2 largo">'
+    '<figure class="depois"><figcaption>Falta uma informação</figcaption><p class="bolha"><b>Tutor:</b> quanto é a castração?</p><p class="bolha"><b>Tom:</b> O valor da castração depende da espécie do seu pet. Você poderia me informar se é um cachorro ou um gato?</p><span class="nota">Explica o motivo e pergunta uma coisa só.</span></figure>'
+    '<figure class="depois"><figcaption>O tutor insiste no valor exato</figcaption><p class="bolha"><b>Tutor:</b> mas qual é o valor certinho?</p><p class="bolha"><b>Tom:</b> O valor exato depende da avaliação do veterinário, por isso trabalhamos com essa faixa de preço. O valor final é confirmado na consulta antes da cirurgia, que custa R$ 150,00. Gostaria de agendar a consulta para o seu gato?</p><span class="nota">Não inventa um número. Repete o motivo e oferece o próximo passo.</span></figure>'
+    '</div>\n'
+    '<h3>O que o teste do agente mostrou</h3>\n'
+    '<p>Com o apoio do Claude, rodei 22 casos no protótipo: perguntas comuns, um sinal de emergência, uma tentativa de burlar as regras e um CPF no meio da frase. Em 20, o agente respondeu como a especificação pede. Num deles a IA não respondeu, e no outro apareceu o erro mais importante:</p>\n'
+    + _decisoes([
+        ('Na pergunta sobre a parcela da castração de um gato macho, o agente informou de R$ 700 a R$ 950. O certo é de R$ 700 a R$ 800. Repeti a pergunta, e ele errou em 6 de 7 vezes.',
+         'O sistema só conferia se cada número existia na tabela. Agora ele confere também se a faixa é a do pet citado e, se não for, corrige ou descarta a resposta.',
+         'Corrigido', 'Repeti a pergunta 20 vezes depois da correção, e nenhuma faixa errada apareceu.'),
+    ], 'Problema visto no teste do agente e decisão tomada')
+    + '<p>O que aprendi: pedir à IA para não errar não basta. Preço precisa de uma conferência fora dela.</p>\n'
+    + '<h3>Trade-offs do agente</h3>\n'
+    + _tradeoffs([
+        ('IA só na parte de valores',
+         'o agendamento já funciona com menu, e um erro ali custaria uma consulta.',
+         'uma frase completa no menu inicial ainda pode cair no “não entendi”.'),
+        ('Um modelo de IA mais leve',
+         'a maioria das respostas chegou em menos de 3 segundos.',
+         'a mais lenta levou 14 segundos, e 2 de 49 pedidos ficaram sem resposta. Nesses casos, o Tom avisa e oferece os valores principais.'),
+    ])
 )
 
 # Aprendizados do Tom: o teste com tutores aconteceu, então o próximo passo muda

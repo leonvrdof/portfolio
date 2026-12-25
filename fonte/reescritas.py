@@ -34,3 +34,30 @@ ASS = [
  ("Uma interface mais intuitiva aumentaria o engajamento.", "Uma interface mais fácil de usar faria as pessoas usarem mais o app."),
  ("Clareza e praticidade, refletindo a identidade acessível e objetiva do Assaí: navegação simples, botões arredondados, tipografia legível e só o essencial em cada tela.", "Navegação simples, botões arredondados, letra legível e só o necessário em cada tela, no tom direto da marca Assaí."),
 ]
+TOM = [
+ # 24/12/2026: a clínica existe, mas o projeto é estudo
+ ("Fora do expediente, o tutor fica sem resposta.",
+  "Fora do expediente, o tutor fica sem resposta. A clínica existe e eu a conheço, mas ela não encomendou nem usa o Tom. O cenário e os preços variáveis são fictícios, criados para este estudo."),
+ # 24/12/2026: separa o que funciona no protótipo do que é versão futura
+ ("O Tom cobre a jornada do tutor de ponta a ponta e só chama a equipe quando o sistema falha ou há emergência.",
+  "O fluxo completo vai do cadastro à receita digital. No protótipo, o Tom já agenda, reagenda e cancela consultas e informa os valores. Receita digital e tirar dúvidas ficam para a próxima versão. A equipe entra quando há emergência, quando o sistema falha ou quando o tutor pede."),
+]
+# 24/12/2026: Drogaria com frases mais diretas e a revisão de leitura trocada (o Hemingway App foi feito para o inglês)
+DRO = [
+ ("Para dar início à resolução do desafio proposto, o Double Diamond foi utilizado para guiar o desenvolvimento do fluxo conversacional. O uso dessa metodologia contribuiu para descobrir, definir, desenvolver e entregar a solução proposta para o desafio.",
+  "Usei o Double Diamond, um método em quatro fases: primeiro entender o problema, depois desenhar a solução."),
+ ("Primeiramente, o levantamento das informações foi realizado através de benchmarking para compreender as principais dúvidas e necessidades do público-alvo, servindo como base para o desenvolvimento da FAQ e posteriormente do fluxo completo. Também utilizei os materiais de estudo da Arara School e Blip Academy, além de pesquisas em artigos sobre UX Writing e boas práticas da área.",
+  "Comparei outros chatbots para levantar as dúvidas mais comuns. Elas viraram a base do FAQ, a lista de perguntas frequentes, e depois do fluxo. Também estudei materiais da Arara School e da Blip Academy e artigos de UX Writing."),
+ ("Emojis estratégicos: Usados para humanizar, reduzindo a carga cognitiva e facilitando a leitura.",
+  "Emojis: Só para dar um tom próximo, nunca no lugar de uma palavra."),
+ ("Heminwayapp: faz a classificação do nível de escrita, tendo como objetivo principal: escrever no nível de leitura de 5ª série.",
+  "Facilidade de leitura: comecei com o Hemingway App, mas ele foi feito para textos em inglês. Refiz a conta com o índice Flesch adaptado ao português: as mensagens deste case marcaram 68 de 100, na faixa “fácil”."),
+ ("Iniciei o desenho do fluxo esboçando um mapa mental. O objetivo foi estruturar e organizar os insights levantados durante a fase de descoberta.",
+  "Comecei por um mapa mental, para organizar o que descobri antes de desenhar o fluxo. Depois, revisei as mensagens de erro: elas não culpam a pessoa e dizem o que fazer. Também mudei o caminho de quem recusa a política de privacidade: antes a conversa voltava ao mesmo ponto, agora a pessoa segue para as dúvidas."),
+ ("Como resultado das etapas anteriores, a arquitetura do bot da Drogaria Popular foi desenvolvida com base no escopo do projeto.",
+  "O resultado é o fluxo completo do bot, dentro do escopo pedido."),
+ ("Teste de usabilidade: Antes da implementação do chatbot, será necessário submetê-lo a testes de usabilidade para validar todos os fluxos criados, bem como testes A/B visando a melhoria contínua.",
+  "Teste de usabilidade: Este fluxo ainda não foi testado com pessoas. É o próximo passo, antes de construir o chatbot."),
+ ("Features futuras: Criação de novos fluxos conversacionais, como a opção de compras dentro do WhatsApp, aproveitando o desenvolvimento do fluxo de cadastro. Como também a curadoria e análises de métricas, como CSAT, NPS, taxa de transbordo entre outras.",
+  "Depois do teste: Criar a compra pelo WhatsApp, usando o cadastro que já existe, e acompanhar a satisfação das pessoas e quantas conversas precisam de atendimento humano."),
+]
